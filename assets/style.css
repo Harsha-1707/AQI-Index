@@ -1,0 +1,56 @@
+/* Main App Styling */
+.stApp {
+  background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+  color: #ffffff;
+  font-family: "Inter", sans-serif;
+}
+
+/* Glassmorphism Containers */
+.st-emotion-cache-1r6slb0,
+.st-emotion-cache-16ids99 {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 2rem;
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+}
+
+/* Header Styling */
+h1 {
+  font-weight: 800;
+  font-size: 3rem !important;
+  background: -webkit-linear-gradient(#f8f9fa, #ced4da);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* Sidebar Styling */
+.stSidebar {
+  background: rgba(0, 0, 0, 0.3) !important;
+  backdrop-filter: blur(15px);
+}
+
+/* Metric Cards */
+[data-testid="stMetricValue"] {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #00d2ff;
+}
+
+/* Custom Button */
+.stButton > button {
+  background: linear-gradient(90deg, #00d2ff 0%, #3a7bd5 100%);
+  color: white;
+  border: none;
+  border-radius: 25px;
+  padding: 10px 30px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.stButton > button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
